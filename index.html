@@ -189,6 +189,29 @@
                         Abrir Seguridad
                     </a>
                 </div>
+
+                <!-- Tarjeta Programación Java -->
+                <div class="group glass-card rounded-2xl p-6 shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 opacity-0 animate-fade-in-up flex flex-col h-full relative overflow-hidden" style="animation-delay: 0.6s;">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-amber-100 dark:bg-amber-900/30 rounded-full blur-3xl -mr-10 -mt-10 pointer-events-none"></div>
+                    <div class="w-12 h-12 bg-amber-100 dark:bg-amber-900/50 text-amber-600 dark:text-amber-400 rounded-xl flex items-center justify-center mb-4 z-10">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                    </div>
+                    <div class="inline-block px-3 py-1 bg-gray-100 dark:bg-gray-800 text-xs font-semibold rounded-full w-max mb-3 text-gray-700 dark:text-gray-300 z-10">SMR - Programación</div>
+                    <h3 class="text-xl font-bold mb-2 group-hover:text-amber-600 dark:group-hover:text-amber-400 transition-colors z-10">Introducción a la Programación (H1-H3)</h3>
+                    <p class="text-gray-600 dark:text-gray-400 text-sm flex-1 mb-6 z-10">Java: entrada/salida, menús, bucles, métodos, try/catch y validación, con test de examen.</p>
+                    <div class="mb-4 z-10">
+                        <div class="flex justify-between text-xs mb-1">
+                            <span class="font-semibold text-gray-600 dark:text-gray-400" id="prog-status-text">Sin iniciar sesión</span>
+                            <span class="font-bold text-amber-600 dark:text-amber-400" id="prog-percent-text">--%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                            <div id="prog-progress-bar" class="bg-amber-500 h-2 rounded-full transition-all duration-1000" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    <a href="programacion_java.html" class="flex items-center justify-center w-full bg-gray-900 dark:bg-white text-white dark:text-gray-900 font-bold py-3 rounded-xl hover:scale-[1.02] transition-transform z-10 shadow-sm">
+                        Abrir Programación
+                    </a>
+                </div>
             </div>
         </main>
     </div>
@@ -348,12 +371,13 @@
                 await loadCloudProgress(user.uid, 'digitalizacion_ut2_ut3', 'dig');
                 await loadCloudProgress(user.uid, 'sost_ut1', 'sost');
                 await loadCloudProgress(user.uid, 'seguridad_informatica', 'seg');
+                await loadCloudProgress(user.uid, 'programacion_java', 'prog');
             } else {
                 document.getElementById('auth-btn-group').classList.remove('hidden');
                 document.getElementById('user-profile-group').classList.add('hidden');
                 
                 // Resetear progreso visual
-                ['ut1', 'dig', 'sost', 'seg'].forEach(mod => {
+                ['ut1', 'dig', 'sost', 'seg', 'prog'].forEach(mod => {
                     document.getElementById(`${mod}-progress-bar`).style.width = '0%';
                     document.getElementById(`${mod}-percent-text`).innerText = '--%';
                     document.getElementById(`${mod}-status-text`).innerText = 'Inicia sesión para ver tu progreso';
