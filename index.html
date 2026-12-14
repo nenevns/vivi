@@ -212,6 +212,52 @@
                         Abrir Programación
                     </a>
                 </div>
+
+                <!-- Tarjeta Sostenibilidad UT4 (Economía circular) -->
+                <div class="group glass-card rounded-2xl p-6 shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 opacity-0 animate-fade-in-up flex flex-col h-full relative overflow-hidden" style="animation-delay: 0.7s;">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-teal-100 dark:bg-teal-900/30 rounded-full blur-3xl -mr-10 -mt-10 pointer-events-none"></div>
+                    <div class="w-12 h-12 bg-teal-100 dark:bg-teal-900/50 text-teal-600 dark:text-teal-400 rounded-xl flex items-center justify-center mb-4 z-10">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+                    </div>
+                    <div class="inline-block px-3 py-1 bg-gray-100 dark:bg-gray-800 text-xs font-semibold rounded-full w-max mb-3 text-gray-700 dark:text-gray-300 z-10">SMR - Sostenibilidad</div>
+                    <h3 class="text-xl font-bold mb-2 group-hover:text-teal-600 dark:group-hover:text-teal-400 transition-colors z-10">Sostenibilidad UT4 (Economía circular)</h3>
+                    <p class="text-gray-600 dark:text-gray-400 text-sm flex-1 mb-6 z-10">Economía circular, ciclo de vida, ecodiseño y cómo preparar las 5 preguntas cortas del examen H4.</p>
+                    <div class="mb-4 z-10">
+                        <div class="flex justify-between text-xs mb-1">
+                            <span class="font-semibold text-gray-600 dark:text-gray-400" id="sost4-status-text">Sin iniciar sesión</span>
+                            <span class="font-bold text-teal-600 dark:text-teal-400" id="sost4-percent-text">--%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                            <div id="sost4-progress-bar" class="bg-teal-500 h-2 rounded-full transition-all duration-1000" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    <a href="sostenibilidad_ut4.html" class="flex items-center justify-center w-full bg-gray-900 dark:bg-white text-white dark:text-gray-900 font-bold py-3 rounded-xl hover:scale-[1.02] transition-transform z-10 shadow-sm">
+                        Abrir Sostenibilidad UT4
+                    </a>
+                </div>
+
+                <!-- Tarjeta Digitalización UT4 (THD) -->
+                <div class="group glass-card rounded-2xl p-6 shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 opacity-0 animate-fade-in-up flex flex-col h-full relative overflow-hidden" style="animation-delay: 0.8s;">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-sky-100 dark:bg-sky-900/30 rounded-full blur-3xl -mr-10 -mt-10 pointer-events-none"></div>
+                    <div class="w-12 h-12 bg-sky-100 dark:bg-sky-900/50 text-sky-600 dark:text-sky-400 rounded-xl flex items-center justify-center mb-4 z-10">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"></path></svg>
+                    </div>
+                    <div class="inline-block px-3 py-1 bg-gray-100 dark:bg-gray-800 text-xs font-semibold rounded-full w-max mb-3 text-gray-700 dark:text-gray-300 z-10">SMR - Digitalización</div>
+                    <h3 class="text-xl font-bold mb-2 group-hover:text-sky-600 dark:group-hover:text-sky-400 transition-colors z-10">Digitalización UT4 (THD)</h3>
+                    <p class="text-gray-600 dark:text-gray-400 text-sm flex-1 mb-6 z-10">Tecnologías habilitadoras digitales, datos, KPI y la preparación del examen de preguntas cortas (18/12).</p>
+                    <div class="mb-4 z-10">
+                        <div class="flex justify-between text-xs mb-1">
+                            <span class="font-semibold text-gray-600 dark:text-gray-400" id="dig4-status-text">Sin iniciar sesión</span>
+                            <span class="font-bold text-sky-600 dark:text-sky-400" id="dig4-percent-text">--%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                            <div id="dig4-progress-bar" class="bg-sky-500 h-2 rounded-full transition-all duration-1000" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    <a href="digitalizacion_ut4.html" class="flex items-center justify-center w-full bg-gray-900 dark:bg-white text-white dark:text-gray-900 font-bold py-3 rounded-xl hover:scale-[1.02] transition-transform z-10 shadow-sm">
+                        Abrir Digitalización UT4
+                    </a>
+                </div>
             </div>
         </main>
     </div>
@@ -372,12 +418,14 @@
                 await loadCloudProgress(user.uid, 'sost_ut1', 'sost');
                 await loadCloudProgress(user.uid, 'seguridad_informatica', 'seg');
                 await loadCloudProgress(user.uid, 'programacion_java', 'prog');
+                await loadCloudProgress(user.uid, 'sost_ut4', 'sost4');
+                await loadCloudProgress(user.uid, 'dig_ut4', 'dig4');
             } else {
                 document.getElementById('auth-btn-group').classList.remove('hidden');
                 document.getElementById('user-profile-group').classList.add('hidden');
                 
                 // Resetear progreso visual
-                ['ut1', 'dig', 'sost', 'seg', 'prog'].forEach(mod => {
+                ['ut1', 'dig', 'sost', 'seg', 'prog', 'sost4', 'dig4'].forEach(mod => {
                     document.getElementById(`${mod}-progress-bar`).style.width = '0%';
                     document.getElementById(`${mod}-percent-text`).innerText = '--%';
                     document.getElementById(`${mod}-status-text`).innerText = 'Inicia sesión para ver tu progreso';
